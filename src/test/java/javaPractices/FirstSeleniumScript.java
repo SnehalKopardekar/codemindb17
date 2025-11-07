@@ -18,6 +18,7 @@ public class FirstSeleniumScript {
    
    driver.manage().window().maximize();
    driver.manage().window().minimize();
+   driver.get("http://www.facebook.com");
    driver.quit();
    
 	}
